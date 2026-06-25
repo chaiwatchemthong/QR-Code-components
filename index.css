@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(222, 222, 222);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contrainer{
+    display: flex;
+    width: 250px;
+    height: 420px;
+    background-color: aliceblue;
+    border-radius: 15px;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+}
+.image{
+    padding-top: 15px;
+    width: 200px; 
+    border-radius: 5px; 
+    height: 200px;
+}
+h2{
+    text-align: center;
+    padding: 15px 15px 0px 15px;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.description{
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 14px;
+    
+}
